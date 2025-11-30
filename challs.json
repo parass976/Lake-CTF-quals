@@ -1,0 +1,339 @@
+{
+    "data": {
+        "crypto": [
+            {
+                "category": "crypto",
+                "description": "Master Skywalker, there are too many of them. What are we going to do?",
+                "files": [
+                    "/files/a41d6f66b88ed29086db3d86840ac7cb/chall.py?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozNjd9.aSw1Jg.LNt-h7hOShpnp5vDI5YRdVgzW2g",
+                    "/files/f9a87adbd84fc3ff77707a63a8a248a5/keys.json?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozNjh9.aSw1Jg.Rm5mqIHKwJRPlnp-aStwWwnq0wo"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 126,
+                "name": "Revenge of the Sith",
+                "points": 100,
+                "solves": 256
+            },
+            {
+                "category": "crypto",
+                "description": "I used perfect secrecy to encode these qubits",
+                "files": [
+                    "/files/3e122e4edb24c35f631d57acd7f8dcfc/chall.py?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozODd9.aSw1Jg.yf91J7-MUBKVsJZMM9BxMGN0uMY"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 133,
+                "name": "Quantum vernam",
+                "points": 100,
+                "solves": 230
+            },
+            {
+                "category": "crypto",
+                "description": "I finally finished my new login system. It even uses 2 different verification systems!",
+                "files": [
+                    "/files/3f8eaddebd3b1b31a8b5315c93a771fe/chall.py?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MDR9.aSw1Jg.boNukBaZwDEVIeqIc8F6kCmEsoE",
+                    "/files/25e68597c2a7c66b7f6acf5eb89d156e/Dockerfile?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MDV9.aSw1Jg.WyDmSxa6qMO5BVUGA6MGoL9cJfc"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 138,
+                "name": "Ez Part",
+                "points": 100,
+                "solves": 109
+            },
+            {
+                "category": "crypto",
+                "description": "I don't like sand. It's coarse and rough and irritating, and it gets everywhere. Not like here. Here, everything is soft and smooth.",
+                "files": [
+                    "/files/4dd8c400076f9a42dbc32242ac070713/chall.py?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozODV9.aSw1Jg.oHV5TntxVQlNp75TVdRc-g8X1Jo",
+                    "/files/143fd870b0fc5650bd482b5fbbeedcb1/keys.json?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozODZ9.aSw1Jg.a81KZpYpmlP2Lel0TwCkOgykeWI"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 125,
+                "name": "Attack of the Clones",
+                "points": 100,
+                "solves": 197
+            },
+            {
+                "category": "crypto",
+                "description": "You will never guess the flag",
+                "files": [
+                    "/files/845386bda95e77e45e775e4cafa42876/Guessflag.py?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozOTh9.aSw1Jg.7-9sQ05UycI2XtQnNXtfb7wavZk"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 137,
+                "name": "Guess Flag",
+                "points": 100,
+                "solves": 314
+            },
+            {
+                "category": "crypto",
+                "description": "A long time ago, in a galaxy far far away...",
+                "files": [
+                    "/files/99ff2fe35ed9616c35000d380244764e/chall.py?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozNjl9.aSw1Jg.nvH91AdilxqG201pQWT0ndzphRs",
+                    "/files/f23c0299c472e051e24bde56bb823d91/keys.json?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozNzB9.aSw1Jg.b15afNI1j8i7XlFazENZ8zax97Y"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 127,
+                "name": "The Phantom Menace",
+                "points": 100,
+                "solves": 303
+            }
+        ],
+        "misc": [
+            {
+                "category": "misc",
+                "description": "What are these SMS I received as soon as I connected to the gNB?\nHint: To confiure NAS5GS, please follow this guide https://github.com/SysSec-KAIST/LTESniffer/blob/main/pcap_file_example/README.md for the first part and enable the NR/5GS equivalent protocols of the LTEs one presented in 2nd part (i.e. MAC-NR,PDCP-NR,RLC-NR,NAS-5GS)\nPS:These packets are valid transmissions with an actual phone",
+                "files": [
+                    "/files/4eb16c16c2fb1052f32820ad82d2c3de/chall.pcap?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MjF9.aSw1Jg.tDRRBY0ODoHvRfWdphp3hAevGaQ"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 141,
+                "name": "Pls respond",
+                "points": 142,
+                "solves": 20
+            },
+            {
+                "category": "misc",
+                "description": "I downloaded a track from Soundcloud on a sketchy website. Somehow the cover images seem both a bit off? But I cannot find any notable difference, maybe they got modified to hide something? The two images contain two different flags but they're both valid to solve this challenge, you just need a single one. Wrap the flag in lowercase inside EPFL{}! ",
+                "files": [
+                    "/files/2d595ff0f07515d3506df4d6851d83f2/c_ki_7_taspe__prod._anate.mp3?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MzR9.aSw1Jg.YpJYvyzqLZdGcW3DDnslbxP08LM"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 142,
+                "name": "illegal downloading",
+                "points": 100,
+                "solves": 74
+            },
+            {
+                "category": "misc",
+                "description": "Have you thought about maybe downloading more RAM? I've heard it helps you get to the bottom of things.",
+                "files": [
+                    "/files/b5bb4d6f38bca78341c77a95a9cb24a4/bomb.zip?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozNzF9.aSw1Jg.72E8c_8WzZhvFtgfMGBr9p_QxTc"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 128,
+                "name": "zipbomb",
+                "points": 100,
+                "solves": 360
+            },
+            {
+                "category": "misc",
+                "description": "yo dawg i heard you like words in your wordle so i put words in your words so words",
+                "files": [
+                    "/files/5489e156b7ec9ceed0afdccb1ffcfbd2/word_list.txt?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozNzJ9.aSw1Jg.2ZFv_BPLBWqM-0SQGPvHQzOLb9o"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 129,
+                "name": "Wordler",
+                "points": 100,
+                "solves": 164
+            }
+        ],
+        "pwn": [
+            {
+                "category": "pwn",
+                "description": "Something something stack on the stack",
+                "files": [
+                    "/files/2d9803b62afab7dd237cd09753def3af/chall.py?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MTR9.aSw1Jw.7mmAAlmnSIYvzcimHY9Y9JrGDBQ",
+                    "/files/293eb423d035582554a456ce20337b52/stackception-2?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MTV9.aSw1Jw.DVte3Dgvuw5a2uOHEsq7eVuKY8M",
+                    "/files/b5b0cd87dc972e83224bd534953f28c1/stackception-asm?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MTZ9.aSw1Jw.kC-HK7y9PmySbyBFZ1RrYFvZW3w",
+                    "/files/84d507481906bf99a80e698474bc1944/libc.so.6?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MTd9.aSw1Jw.NMXYHW4SgwqVcpFWmI9MvkXcRwg",
+                    "/files/23d56689c0ed667955cffc5a05f66940/ld-linux-x86-64.so.2?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MTh9.aSw1Jw.rno_vct6ajaEksnaURuNwis1cA8"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 144,
+                "name": "stackception-2",
+                "points": 117,
+                "solves": 28
+            },
+            {
+                "category": "pwn",
+                "description": "'tis but a warmup",
+                "files": [
+                    "/files/f4c5e09173c9b06e125f97642c683624/stackception-asm?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MTF9.aSw1Jg.ibAAyjnFoYlah5prVJFmhgCBZSQ",
+                    "/files/df629ae6a14563dae5660aa2f4214909/libc.so.6?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MTJ9.aSw1Jg.GV3_Wz_zw3Or29KlrMXTxEVkINo",
+                    "/files/973053d6b39a95bd03801a08d86f6b06/ld-linux-x86-64.so.2?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MTN9.aSw1Jg.4uP9h_xFit3l_gm66DDfnVFHhJA",
+                    "/files/1b2763fc272a753f1b923de68ea0f70d/stackception-1?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MjR9.aSw1Jg.tV4wIRibxPLqyGuqn0bFlto_oHk",
+                    "/files/b9107641804ecaed975156af14aaba8e/chall.py?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MjZ9.aSw1Jg.8RCJoCcLaetRl9f1pZUBA7pscAI"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 143,
+                "name": "stackception-1",
+                "points": 100,
+                "solves": 136
+            },
+            {
+                "category": "pwn",
+                "description": "If you send a Pwndbg PR to fix this I will give you the first 5 letters of the flag.",
+                "files": [
+                    "/files/c2c7c5239c7d3dda972dd4602a86c830/new-mitigations.tar.gz?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozNjR9.aSw1Jg._pVhRsxRqEpNYftkH8UQgaaioJY"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 124,
+                "name": "New Mitigations",
+                "points": 100,
+                "solves": 60
+            },
+            {
+                "category": "pwn",
+                "description": "In computer science, a doubly linked list is a linked data structure that consists of a set of sequentially linked records called nodes.",
+                "files": [
+                    "/files/25ac7835a886aee39769b8c2dcb15182/unlink-this.tar.gz?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MjJ9.aSw1Jw.YGMK_1n384CZmp4GtVD6lQh8lEo"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 134,
+                "name": "Unlink THIS!",
+                "points": 138,
+                "solves": 22
+            },
+            {
+                "category": "pwn",
+                "description": "so this year I wrote another terrible allocator whose sole purpose is to be pwned",
+                "files": [
+                    "/files/42b2bc152673e1cbff5c7a3ff1d10e47/snalloc.tar.gz?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MzF9.aSw1Jw.4Z94F3eCK6lyNQIzDDqDXKTC-9c"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 139,
+                "name": "still-not-malloc",
+                "points": 246,
+                "solves": 11
+            }
+        ],
+        "rev": [
+            {
+                "category": "rev",
+                "description": "A classic dilemma. Hint: there are no hidden tricks. You're sandboxed, don't waste tiem poking the filesystem or the network. You just need to solve it the standard way. Example python: `while True: print(1)\\nEOF`",
+                "files": [
+                    "/files/944eabbc24adc4eba726118563c8f4d1/run_fakeflag?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozODF9.aSw1Jw.p39heh5lK-MvM6hvCB4O9mfZmKc",
+                    "/files/9d5641cd86305b8b6a36bc4832c6f5ed/Dockerfile_redacted?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0Mjd9.aSw1Jw.A7wNNL4u9UkujaUH_P9Yr9IslOg",
+                    "/files/74b4de33bc67ca989aa3a0dc77940cb1/chal?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0Mjh9.aSw1Jw.jk_UQw7wWCgwdua9JjwGMWm4-BQ",
+                    "/files/536c73363f58c7a34c729b5ed6fb6b32/compose.yaml?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MzV9.aSw1Jw.nvp5BPcY535Dfegm2XQtIxYGg1Q"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 131,
+                "name": "dilemma",
+                "points": 100,
+                "solves": 149
+            },
+            {
+                "category": "rev",
+                "description": "Can you recreate our beat?",
+                "files": [
+                    "/files/99e5b40ddc9bbb51f7d93c5d2bf9249d/main?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MzJ9.aSw1Jw.mz92242zFqO6q8gM24zcQxfKvLE"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 123,
+                "name": "drum machine",
+                "points": 100,
+                "solves": 177
+            },
+            {
+                "category": "rev",
+                "description": "I will show you what a real CTF is...",
+                "files": [
+                    "/files/8dd208f0f0b0feca53e50a89eba6a118/verifier?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozODJ9.aSw1Jw.-5bqK7rM35OXlvI9Dt4IaByTbxw",
+                    "/files/51f860b1bc0ddadf8ce3c0d83fc32da1/a_real_ctf_linux.zip?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozODN9.aSw1Jw.mOBc6KLsnnZ-2rfCHUKbYswEzVw",
+                    "/files/a4178e348281a2d0f06016dcf9e32640/a_real_ctf_windows.zip?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozODR9.aSw1Jw.WT9e0uCen2TlJoMKglCFN0_o-MQ"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 132,
+                "name": "A real CTF",
+                "points": 124,
+                "solves": 25
+            },
+            {
+                "category": "rev",
+                "description": "shouldn't take too long..",
+                "files": [
+                    "/files/0d998502b41581ce757f2e21b60f8380/anothapk.apk?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozODl9.aSw1Jw.43oMaAHgyhJvJEFp6FH_T3p7hYY"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 135,
+                "name": "Another Android Applaketion",
+                "points": 100,
+                "solves": 121
+            }
+        ],
+        "web": [
+            {
+                "category": "web",
+                "description": "Let's go gambling!",
+                "files": [
+                    "/files/9458b862a0413a67830a52831194bb1e/gamblecore.zip?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjo0MDJ9.aSw1Jw.vdz9ofgVhSfmcJYvh_1EPVAr-yk"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 140,
+                "name": "gamblecore",
+                "points": 100,
+                "solves": 173
+            },
+            {
+                "category": "web",
+                "description": "Le Canard du Lac is a news website run by a collective of hackers from Lake Leman (or Geneva). No brute-forcing is required.",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 147,
+                "name": "Le Canard du Lac",
+                "points": 100,
+                "solves": 313
+            },
+            {
+                "category": "web",
+                "description": "No passwords or validation codes needed! Authenticate via email with our revolutionary MagicAuth\u2122 system.\r\n\r\nnote: You need to figure out where the SMTP server is running on remote.",
+                "files": [
+                    "/files/9fac149460f02dcfd43f15aa3462a87c/magicauth.zip?token=eyJ1c2VyX2lkIjoxMTU4LCJ0ZWFtX2lkIjpudWxsLCJmaWxlX2lkIjozNzR9.aSw1Jw.o5KE7C7aOOutfhx_-i4EF5DSWF8"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 130,
+                "name": "MagicAuth",
+                "points": 100,
+                "solves": 64
+            }
+        ]
+    },
+    "title": "LakeCTF '25-'26 Quals",
+    "url": "https://lakectf.epfl.ch"
+}
